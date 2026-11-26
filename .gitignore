@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pdf
+*.pdf.pre-meta-inject
+.meta-inject-manifest.json
+.env

@@ -1,0 +1,31 @@
+# One keyword per line. Lines that start with # are skipped.
+Account Management
+Enterprise Sales
+SaaS
+CRM
+Salesforce
+HubSpot
+Upselling
+Cross-selling
+Customer Success
+Revenue Growth
+Pipeline Management
+B2B Sales
+Negotiation
+Stakeholder Management
+Contract Renewal
+Account Expansion
+Key Account Management
+Client Retention
+Consultative Selling
+Solution Selling
+Business Development
+Strategic Partnerships
+Customer Relationship Management
+Sales Strategy
+Quota Attainment
+Territory Management
+Value Selling
+Commercial Acumen
+Go-to-Market
+Market Expansion
